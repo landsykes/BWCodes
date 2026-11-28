@@ -370,7 +370,7 @@
     left:0;
     right:0;
     bottom:0;
-    background: url(URL_FOND_POKEMON) center / cover no-repeat;
+    background: url(https://cdnb.artstation.com/p/assets/images/images/074/783/489/large/dan-kent-battle-background-2.jpg?1712930976) center / cover no-repeat;
     -webkit-mask: var(--shape) center / 100% 100% no-repeat;
             mask: var(--shape) center / 100% 100% no-repeat;
 }
