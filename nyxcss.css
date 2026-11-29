@@ -1,0 +1,537 @@
+.RPNyx { 
+  max-width:580px; 
+  font-family: "Assistant", sans-serif; 
+  margin:auto; 
+  --shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cpath d='M 78 0 C 105.614 0 128 22.386 128 50 C 128 22.386 150.386 0 178 0 L 256 0 L 256 78 C 256 105.614 233.614 128 206 128 C 233.614 128 256 150.386 256 178 L 256 256 L 178 256 C 150.386 256 128 233.614 128 206 C 128 233.614 105.614 256 78 256 L 0 256 L 0 178 C 0 150.386 22.386 128 50 128 C 22.386 128 0 105.614 0 78 L 0 0 Z'/%3E%3C/svg%3E");
+}
+
+.RPNyx, .RPNyx * {
+    box-sizing: border-box;
+}
+
+.RPNyx .landy-block {
+    background-color:#ffffff;
+    border-radius:4px;
+    border:1px solid #395bc333;
+    position:relative;
+}
+
+.RPNyx .landy-gap {
+    height:16px;
+    background:transparent;
+}
+
+/*BANNER*/   
+
+.RPNyx .landy-bannerWrap {
+    position:relative;
+    width:100%;
+    height:240px;
+    overflow:hidden;
+    border-radius:4px 4px 0 0;
+    background:#ffffff;  
+}
+
+.RPNyx .landy-bannerWrap img {
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.RPNyx .landy-bannerWrap .landy-bannerFade {
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg, #ffffff00 0%, #ffffff99 45%, #fffffff5 100%);
+}
+
+.RPNyx .landy-bannerWrap .landy-bannerTitle {
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:0 20px 16px;
+    text-align:center;
+}
+
+.RPNyx .landy-bannerWrap .landy-bannerTitle .landy-RPTitle {
+    position: relative;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 34px;
+    letter-spacing: 1px;
+    line-height: 27px;
+    color: #141824;
+    margin: 0;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.RPNyx .landy-bannerWrap .landy-bannerTitle .landy-RPSubTitle {
+    position:relative;
+    margin-top:-5px;
+    font-style:italic;
+    font-size:13px;
+    letter-spacing:1px;
+    color:#395bc3;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+}
+
+.RPNyx .landy-bannerWrap .landy-bannerTitle .landy-RPSubTitle:before, 
+.RPNyx .landy-bannerWrap .landy-bannerTitle .landy-RPSubTitle:after {
+    content:'';
+    flex:1;
+    max-width:100px;
+    height:1px;
+    background:linear-gradient(90deg, transparent, #395bc38c, transparent);
+}
+
+.RPNyx .landy-infobar {
+    background:#ffffff;
+    border-top:1px solid #395bc333;
+    border-bottom:1px solid #395bc333;
+    text-align:center;
+    padding:8px 10px;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:#395bc3;
+}
+
+.RPNyx .landy-dataRP {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:6px;
+    padding:14px 20px 0;
+}
+
+.RPNyx .landy-dataRP .landy-subdata {
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    padding-right:11px;
+    overflow:hidden;
+    border-radius:3px;
+    border:1px solid #395bc333;
+    background-color:#395bc310;
+    font-size:12px;
+    font-weight:600;
+    color:#141824;
+}
+
+.RPNyx .landy-dataRP .landy-subdata .landy-titlesubdata {
+    margin-right:4px;
+    padding:3px 10px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:#ffffff;
+    text-shadow:0 1px 1px #10204a66;
+    background:linear-gradient(90deg, #395bc3, #bcbcbc);
+    background-size:250% 100%;
+}
+
+/*TRIGGER WARNING*/
+
+.RPNyx .landy-trigger {
+    display:flex;
+    align-items:stretch;
+    gap:12px;
+    margin:16px 20px 0;
+    overflow:hidden;
+    background-color:#fdecef;
+    border:1px solid #c96a6a;
+    border-radius:3px;
+    font-size:12.5px;
+    line-height:1.4;
+    color:#9b3b3b;
+}
+
+.RPNyx .landy-trigger i {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    width:46px;
+    font-size:24px;
+    color:#fff;
+    background-color:#c96a6a;
+}
+
+.RPNyx .landy-trigger div {
+    padding:8px 14px 8px 0;
+}
+
+.RPNyx .landy-trigger b {
+    font-size:11px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:#9b3b3b;
+}
+
+/*BODY*/
+
+.RPNyx .landy-rpbody {
+    display:flex;
+    gap:20px;
+    padding:20px;
+    padding-bottom:20px;
+}
+
+.RPNyx .landy-textcontent {
+    flex:1;
+    font-size:13px;
+    line-height:1.6;
+    color:#222733;
+    text-align:justify;
+    white-space:pre-line;
+    hyphens:auto;
+    -webkit-hyphens:auto;
+}
+
+.RPNyx .landy-sidebar {
+    width:155px;
+    flex-shrink:0;
+    text-align:center;
+}
+
+.RPNyx .landy-sidebar i {
+    font-size:14px;
+}
+
+.RPNyx .landy-sidetitle {
+    margin:0 0 8px;
+    padding:5px 10px;
+    border-radius:3px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    text-align:left;
+    color:#ffffff;
+    background:linear-gradient(90deg, #395bc3, #bcbcbc);
+    background-size:250% 100%;
+}
+
+.RPNyx .landy-sidetitle span {
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.RPNyx .landy-sidebar .landy-poke {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:0px 8px;
+    text-align:left;
+    padding:6px 8px;
+    margin-bottom:5px;
+    background:#395bc310;
+    border:1px solid #395bc333;
+    border-radius:3px;
+}
+
+.RPNyx .landy-sidebar .landy-poke img {
+    width:38px;
+    height:38px;
+    padding:3px;
+    flex-shrink:0;
+    background:var(--shape-soft) center / 100% 100% no-repeat;
+}
+
+.RPNyx .landy-sidebar .landy-poke .landy-pokename {
+    font-size:12px;
+    font-weight:700;
+    color:#141824;
+    line-height:1.2;
+}
+
+.RPNyx .landy-sidebar .landy-poke .landy-pokeinfo {
+    font-size:10px;
+    color:#5f6785;
+    line-height:14px;
+    padding-top:1px;
+}
+
+.RPNyx .landy-sidebar .landy-poke .landy-pokeitem {
+    font-size:10.5px;
+    line-height:14px;
+    color:#5d6478;
+}
+
+.RPNyx .landy-sidebar .landy-rowitem {
+    display:flex;
+    align-items:center;
+    gap:7px;
+    text-align:left;
+    padding:2px 10px 2px 6px;
+    font-size:11.5px;
+    font-weight:600;
+    color:#222733;
+    background:#395bc310;
+    border:1px solid #395bc333;
+    border-radius:3px;
+    margin-bottom:5px;
+}
+
+.RPNyx .landy-sidebar .landy-rowitem img {
+    width:22px;
+    height:22px;
+}
+
+.RPNyx hr {
+    border: none;
+    border-top: 1px dashed #c3c9d9;
+    background: transparent;
+    margin-bottom: -5px;
+    margin-top: 10px;
+}
+
+/*HP BAR*/
+
+.RPNyx .landy-hpbar {
+    width:100%;
+}
+
+.RPNyx .landy-hpbar-label {
+    display:flex;
+    justify-content:space-between;
+    font-size:10px;
+    font-weight:700;
+    color:#5f6785;
+    margin-bottom:3px;
+}
+
+.RPNyx .landy-hpbar-label span:last-child {
+    color:#141824;
+}
+
+.RPNyx .landy-hpbar-track {
+    height:5px;
+    background:#e3e7f2;
+    border-radius:3px;
+    overflow:hidden;
+}
+
+.RPNyx .landy-hpbar-fill {
+    height:100%;
+    width:100%;
+    background:linear-gradient(90deg, #395bc3, #bcbcbc);
+}
+
+/*BOTTOM*/
+
+.RPNyx .landy-mainpoke {
+    padding:16px;
+}
+
+.RPNyx .landy-mainpoke .topmainpoke {
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:12px;
+    color:#141824;
+}
+
+.RPNyx .landy-mainpoke .landy-mainpokeleft {
+    width:100%;
+}
+
+.RPNyx .landy-mainpoke .landy-mainname {
+    font-family:'Cormorant Garamond', serif;
+    text-transform:uppercase;
+    font-weight:700;
+    font-size:20px;
+    letter-spacing:1px;
+    line-height:1;
+}
+
+.RPNyx .landy-mainpoke .landy-mainlvl {
+    font-size:11px;
+    font-weight:600;
+    color:#5f6785;
+    letter-spacing:1px;
+    margin:0px 0 8px;
+}
+
+.RPNyx .landy-mainpoke .landy-mainsprite {
+    position:relative;
+    width:100%;
+    height:96px;
+    margin-bottom:8px;
+}
+
+.RPNyx .landy-mainpoke .landy-mainspritebg {
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background: url(URL_FOND_POKEMON) center / cover no-repeat;
+    -webkit-mask: var(--shape) center / 100% 100% no-repeat;
+            mask: var(--shape) center / 100% 100% no-repeat;
+}
+
+.RPNyx .landy-mainpoke .landy-mainsprite img {
+    position:absolute;
+    left:50%;
+    top:0;
+    width:96px;
+    height:96px;
+    margin-left:-48px;
+    object-fit: none;
+}
+
+.RPNyx .landy-mainpoke .landy-mainstats {
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    font-size:14px;
+    font-weight:700;
+    text-align:center;
+}
+
+.RPNyx .landy-mainpoke .landy-mainstats div {
+    width:calc(33.333% - 4px);
+    padding:2px 0 3px;
+    line-height:1.2;
+    background:#395bc310;
+    border:1px solid #395bc333;
+    border-radius:3px;
+    text-align:center;
+}
+
+.RPNyx .landy-mainpoke .landy-mainstats div b {
+    font-size:9.5px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    color:#395bc3;
+}
+
+.RPNyx .landy-flextalentobj {
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    margin-top:6px;
+}
+
+.RPNyx .landy-mainpoke .landy-maintalent {
+    flex:1;
+    padding:8px 10px;
+    font-size:11.5px;
+    line-height:1.45;
+    color:#5d6478;
+    background:#395bc310;
+    border:1px solid #395bc333;
+    border-radius:3px;
+}
+
+.RPNyx .landy-mainpoke .landy-maintalent b {
+    font-size:11px;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    color:#395bc3;
+}
+
+.RPNyx .landy-modo {
+    padding:16px;
+    font-size:13px;
+    line-height:1.5;
+    color:#222733;
+}
+
+.RPNyx .landy-modo b {
+    font-size:12px;
+    font-weight:700;
+    color:#395bc3 !important;
+    text-transform:uppercase;
+}
+
+.RPNyx highlight {
+  color:#395bc3;
+}
+
+.RPNyx nyx {
+    color:#6699ff;
+}
+
+codebylandy {
+  width:100%;
+  display:block;
+  text-align:center;
+  font-size:10px;
+  color:#8a8f9c;
+  margin-top: 10px;
+  padding-bottom:12px;
+}
+
+
+/*BOTTOM : POKEMON + MODERATION (deux blocs de même hauteur)*/
+
+.RPNyx .landy-bottom {
+    display:flex;
+    align-items:stretch;
+    gap:16px;
+}
+
+.RPNyx .landy-bottom .landy-blockpoke {
+    width:232px;
+    flex-shrink:0;
+}
+
+.RPNyx .landy-bottom .landy-blockmodo {
+    flex:1;
+    min-width:0;
+}
+
+/*FORME DERRIERE LES SPRITES*/
+
+.RPNyx {
+    --shape-soft: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cpath fill='%23395bc3' fill-opacity='.12' d='M 78 0 C 105.614 0 128 22.386 128 50 C 128 22.386 150.386 0 178 0 L 256 0 L 256 78 C 256 105.614 233.614 128 206 128 C 233.614 128 256 150.386 256 178 L 256 256 L 178 256 C 150.386 256 128 233.614 128 206 C 128 233.614 105.614 256 78 256 L 0 256 L 0 178 C 0 150.386 22.386 128 50 128 C 22.386 128 0 105.614 0 78 L 0 0 Z'/%3E%3C/svg%3E");
+}
+
+/*POKEMON AFFICHE*/
+
+.RPNyx .landy-pk {
+    display:none;
+}
+
+.RPNyx .landy-pk.landyactive {
+    display:block;
+}
+
+/*TYPES*/ 
+
+.landy-blockmodo acier,
+.landy-blockmodo combat,
+.landy-blockmodo dragon,
+.landy-blockmodo eau,
+.landy-blockmodo electrik,
+.landy-blockmodo fee,
+.landy-blockmodo feu,
+.landy-blockmodo glace,
+.landy-blockmodo insecte,
+.landy-blockmodo normal,
+.landy-blockmodo plante,
+.landy-blockmodo poison,
+.landy-blockmodo psy,
+.landy-blockmodo roche,
+.landy-blockmodo sol,
+.landy-blockmodo spectre,
+.landy-blockmodo tenebres,
+.landy-blockmodo vol {
+    text-transform:uppercase;
+}
+
+/*NOMS TALENT / OBJET (fond clair)*/
+
+.RPNyx .landy-mainpoke .landy-maintalent b + b {
+    color:#141824 !important;
+}
