@@ -10,7 +10,7 @@
 }
  
 .RPJaden .landy-block {
-    background-color:#171410;
+    background-color:#1e1c18;
     border-radius:4px;
     position:relative;
 }
@@ -28,7 +28,7 @@
     height:240px;
     overflow:hidden;
     border-radius:4px 4px 0 0;
-    background:#171410;  
+    background:#1e1c18;  
 }
  
 .RPJaden .landy-bannerWrap img {
@@ -42,7 +42,7 @@
 .RPJaden .landy-bannerWrap .landy-bannerFade {
     position:absolute;
     inset:0;
-    background:linear-gradient(180deg, #17141000 0%, #17141099 45%, #171410f5 100%);
+    background:linear-gradient(180deg, #1e1c1800 0%, #1e1c1899 45%, #1e1c18f5 100%);
 }
  
 .RPJaden .landy-bannerWrap .landy-bannerTitle {
@@ -90,7 +90,7 @@
 }
  
 .RPJaden .landy-infobar {
-    background:#171410;
+    background:#1e1c18;
     border-top:1px solid #e0c47a33;
     border-bottom:1px solid #e0c47a33;
     text-align:center;
